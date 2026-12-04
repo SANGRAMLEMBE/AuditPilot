@@ -1,0 +1,18 @@
+GSTR-1 - Outward Supplies Return
+GSTIN,27AABCA1234C1Z5
+Period,Apr-2024
+Filing Status,Filed
+Filing Date,11/05/2024
+
+B2B Invoices (Outward Supplies to Registered Persons)
+Buyer GSTIN,Invoice No,Invoice Date,Invoice Value,Taxable Value,CGST,SGST,IGST
+29AAXYZ5678D1Z3,INV-2024-001,05/04/2024,118000,100000,9000,9000,0
+27AAPQR9012E1Z1,INV-2024-002,18/04/2024,59000,45000,4050,4050,0
+
+Summary
+Total Taxable Value,145000
+Total CGST,13050
+Total SGST,13050
+Total IGST,0
+Total Tax,26100
+Invoice Count,2

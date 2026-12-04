@@ -1,0 +1,32 @@
+TAX INVOICE
+========================================
+ABC Manufacturing Pvt Ltd
+GSTIN: 27AABCA1234C1Z5
+Plot 45, MIDC Industrial Area, Pune - 411019
+Phone: 020-12345678
+
+Invoice No  : INV-2024-001
+Invoice Date: 05/04/2024
+Due Date    : 20/04/2024
+
+Bill To:
+XYZ Traders Ltd
+GSTIN: 29AAXYZ5678D1Z3
+No. 12, Commercial Street, Bengaluru - 560001
+
+-------------------------------------------------------------------
+HSN     Description                     Qty   Rate       Amount
+-------------------------------------------------------------------
+8471    Computer Hardware Components    10    10,000     1,00,000
+-------------------------------------------------------------------
+
+Taxable Amount                                        1,00,000.00
+CGST @ 9%                                                9,000.00
+SGST @ 9%                                                9,000.00
+-------------------------------------------------------------------
+TOTAL AMOUNT                                          1,18,000.00
+-------------------------------------------------------------------
+
+Amount in Words: One Lakh Eighteen Thousand Rupees Only
+
+This is a computer generated invoice.

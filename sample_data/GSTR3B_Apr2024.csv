@@ -1,0 +1,21 @@
+GSTR-3B Monthly Return
+GSTIN,27AABCA1234C1Z5
+Period,Apr-2024
+Filing Status,Filed
+
+3.1 Outward Taxable Supplies
+Taxable Value,150000
+Integrated Tax,0
+Central Tax,13500
+State/UT Tax,13500
+Cess,0
+
+4. Eligible ITC
+ITC on Imports (IGST),0
+ITC CGST,6000
+ITC SGST,6000
+
+5. Tax Payable
+Net Tax Payable,15000
+Tax Paid (Cash),15000
+Tax Paid (ITC),12000

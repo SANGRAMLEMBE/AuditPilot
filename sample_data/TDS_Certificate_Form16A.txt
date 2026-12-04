@@ -1,0 +1,35 @@
+FORM NO. 16A
+Certificate under section 203 of the Income-tax Act, 1961
+for Tax Deducted at Source
+
+Certificate No : TDS-2024-MUM-7823
+Assessment Year: 2024-25
+
+DEDUCTOR DETAILS
+================
+Name    : XYZ Traders Ltd
+Address : No. 12, Commercial Street, Bengaluru - 560001
+TAN No  : MUMX12345A
+PAN     : AAXYZ5678D
+
+DEDUCTEE DETAILS
+================
+Name    : ABC Manufacturing Pvt Ltd
+Address : Plot 45, MIDC Industrial Area, Pune - 411019
+PAN     : AABCA1234C
+
+DETAILS OF TAX DEDUCTED AND DEPOSITED IN CENTRAL GOVERNMENT ACCOUNT
+====================================================================
+Quarter  Section  Date of     Gross       TDS         Date of     TDS
+                  Payment     Amount      Deducted    Deposit     Deposited
+Q4       194C     05/04/2024  1,00,000    15,000      15/04/2024  14,500
+
+SUMMARY
+=======
+Gross Amount Paid/Credited  : Rs. 1,00,000.00
+Total TDS Deducted          : Rs. 15,000.00
+Total TDS Deposited         : Rs. 14,500.00
+
+I, the undersigned, certify that the above information is correct.
+Signed: Authorised Signatory
+Date  : 30/05/2024

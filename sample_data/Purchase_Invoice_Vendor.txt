@@ -1,0 +1,29 @@
+PURCHASE INVOICE
+========================================
+Raw Materials Suppliers Co.
+GSTIN: 24AARMS3456F1Z8
+Unit 7, GIDC Estate, Ahmedabad - 380025
+
+Invoice No  : VEND-INV-456
+Invoice Date: 10/04/2024
+
+Purchased By:
+ABC Manufacturing Pvt Ltd
+GSTIN: 27AABCA1234C1Z5
+Plot 45, MIDC, Pune - 411019
+
+-------------------------------------------------------------------
+HSN     Description                     Qty   Rate       Amount
+-------------------------------------------------------------------
+7204    Steel Raw Material              400   200         80,000
+-------------------------------------------------------------------
+
+Taxable Amount                                           80,000.00
+CGST @ 9%                                                 7,200.00
+SGST @ 9%                                                 7,200.00
+-------------------------------------------------------------------
+TOTAL AMOUNT                                             94,400.00
+-------------------------------------------------------------------
+
+ITC Eligible: YES
+Amount in Words: Ninety Four Thousand Four Hundred Rupees Only

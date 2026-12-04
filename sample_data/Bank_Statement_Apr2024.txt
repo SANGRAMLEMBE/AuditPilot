@@ -1,0 +1,25 @@
+STATE BANK OF INDIA
+Account Statement
+========================================
+Account Holder : ABC Manufacturing Pvt Ltd
+Account Number : XXXX-XXXX-7823
+Account Type   : Current Account
+Branch         : Pune Main Branch, IFSC: SBIN0001234
+Statement Period: 01/04/2024 to 30/04/2024
+
+Opening Balance: 2,00,000.00
+========================================
+Date       Description                         Debit       Credit      Balance
+01/04/24   Opening Balance                                              2,00,000.00
+05/04/24   NEFT Transfer - XYZ Traders         -           1,18,000    3,18,000.00
+10/04/24   NEFT - Raw Materials Supplier        94,400      -           2,23,600.00
+18/04/24   NEFT Transfer - PQR Enterprises      -           59,000      2,82,600.00
+25/04/24   GST Payment - Apr 2024               15,000      -           2,67,600.00
+28/04/24   Bank Charges                              400      -          2,67,200.00
+30/04/24   Interest Credit                       -           1,400      2,68,600.00
+========================================
+Total Debits  :  1,09,800.00
+Total Credits :  1,78,400.00
+Closing Balance: 2,68,600.00
+
+Note: Mini statement. For full statement visit netbanking.sbi.co.in

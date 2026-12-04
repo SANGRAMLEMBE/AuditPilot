@@ -1,0 +1,28 @@
+TAX INVOICE
+========================================
+ABC Manufacturing Pvt Ltd
+GSTIN: 27AABCA1234C1Z5
+Plot 45, MIDC Industrial Area, Pune - 411019
+
+Invoice No  : INV-2024-002
+Invoice Date: 18/04/2024
+
+Bill To:
+PQR Enterprises
+GSTIN: 27AAPQR9012E1Z1
+Office 3B, Nariman Point, Mumbai - 400021
+
+-------------------------------------------------------------------
+HSN     Description                     Qty   Rate       Amount
+-------------------------------------------------------------------
+8471    Electronic Components            5    10,000      50,000
+-------------------------------------------------------------------
+
+Taxable Amount                                           50,000.00
+CGST @ 9%                                                 4,500.00
+SGST @ 9%                                                 4,500.00
+-------------------------------------------------------------------
+TOTAL AMOUNT                                             59,000.00
+-------------------------------------------------------------------
+
+Amount in Words: Fifty Nine Thousand Rupees Only

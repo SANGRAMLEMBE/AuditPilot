@@ -1,0 +1,27 @@
+# AuditPilot — tax rules & thresholds
+# NEVER hardcode these in code. Verify against CBIC / Income-tax sources
+# (and with the CA) before any pilot deployment.
+
+# GST rate slabs (%). Union of pre- and post-Sept-2025 slabs so documents
+# from either regime validate. ⚠ CONFIRM with CA before pilot.
+gst_slabs: [0, 5, 12, 18, 28, 40]
+
+# Rounding tolerance for money comparisons (INR)
+rounding_tolerance_inr: 1
+
+# Invoice arithmetic tolerance (taxable + taxes vs printed total) — slightly
+# looser because printed invoices round per-line
+invoice_math_tolerance_inr: 2
+
+# Quantity tolerance for DC vs SO comparison (units)
+qty_tolerance: 0.5
+
+# TDS sections and expected rates (%). ⚠ CONFIRM before pilot.
+tds_sections:
+  "194C": {rate: 1, rate_company: 2}
+  "194J": {rate: 10}
+  "194H": {rate: 2}
+  "194I": {rate: 10}
+
+# Days allowed between invoice date and matching bank credit
+bank_match_window_days: 45
